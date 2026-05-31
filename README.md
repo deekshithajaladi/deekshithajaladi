@@ -87,9 +87,9 @@
 
 ## 📫 Connect With Me
 
-💼 LinkedIn: https://www.linkedin.com/in/YOUR-LINKEDIN
+💼 LinkedIn: https://linkedin.com/in/deekshithajaladi
 
-📧 Email: YOUR-EMAIL
+📧 Email: deekshitha.22j@gmail.com
 
 ---
 
